@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style type="text/css">
+        <!--class selector internal css
+        -->
+        .heading
+        {
+        color:
+        rgb(115,
+        186,
+        207);
+        font-family:cursive;
+        }
+        #head {
+        color:rgb(232,
+        224,
+        134);
+        background-color:black;
+        font-family:cursive;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+    </style>
+    <!-- <link rel="stylesheet" href="teja.css"> <!-- Link to the CSS file  or hv other ways too-->
+    <style type="text/css">
+        @import url(teja.css);
+        /* this is also a way to link css file */
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+</head>
+
+<body>
+    <header>
+        <h1 class="heading"
+            style="color:palevioletred;background-color:rgb(233, 240, 240);font-family:cursive;text-align:center">
+            TEJASHWINI BADAGI</h1>
+    </header>
+    <p>Hi, I'm Tejashwini, a Computer Science Engineering student passionate about technology and problem-solving. I am
+        interested in Web Development, Artificial Intelligence, and Software Development. I enjoy learning new
+        technologies and building projects that help me improve my skills.</p>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a download="resumee" href="./resume tejaa.pdf" target="_blank ">view Resume</a></li>
+        </ul>
+    </nav>
+    <main <section id="home">
+        <h2 class="heading">Home</h2> <!--class selector-->
+        <p id="head"> Welcome to my portfolio! Here you can find information about my background, skills, and projects.
+        </p>
+        <!-- this id is a selector to a single line diffenrent color in group of para-->
+        </section>
+        <section id="about">
+            <h3 class="heading">About Me</h3>
+            <p>I am a dedicated and enthusiastic Computer Science Engineering student with a strong foundation in
+                programming and problem-solving. I have a keen interest in web development and artificial intelligence,
+                and I am always eager to learn new technologies and apply them to real-world problems.</p>
+            <section id="education">
+                <h4>Education</h4>
+                <ul>
+                    <li>Bachelor of Technology in Computer Science Engineering, angadi Institute of Technology and
+                        Management,belagavi (2022 - 2026)</li>
+                    <li>tungal pu college,Jhamkhandi (2020 - 2022)</li>
+                </ul>
+                <section id="goals">
+                    <h4>Goals</h4>
+                    <p>My short-term goal is to gain practical experience through internships and projects in the field
+                        of web development and artificial intelligence. My long-term goal is to become a proficient
+                        software developer and contribute to innovative projects that make a positive impact on society.
+                    </p>
+                </section>
+            </section>
+        </section>
+        <section id="skills">
+            <h4>Skills</h4>
+            <ul>
+                <li>Programming Languages: Python, Java, C++</li>
+                <li>Web Development: HTML, CSS, JavaScript</li>
+                <li>Frameworks: React, Node.js</li>
+                <li>Database Management: MySQL, MongoDB</li>
+            </ul>
+            <ol>
+                <li>Problem Solving</li>
+                <li>Teamwork</li>
+                <li>Communication</li>
+            </ol>
+        </section>
+        <section id="projects">
+            <h4>Projects</h4>
+            <table border="1">
+                <tr>
+                    <th>Project Name</th>
+                    <th>Description</th>
+                    <th>Technologies Used</th>
+                </tr>
+                <tr>
+                    <td>Personal Portfolio Website</td>
+                    <td>A responsive website to showcase my skills and projects.</td>
+                    <td>HTML, CSS, JavaScript</td>
+                </tr>
+                <tr>
+                    <td>Chatbot using AI</td>
+                    <td>A chatbot that can answer user queries using natural language processing.</td>
+                    <td>Python, TensorFlow</td>
+                </tr>
+            </table>
+        </section>
+      <!--  <img src="https://www.sourcesplash.com/i/women" alt="Random Image" width="500" height="300"><br>-->
+        <div>
+            <a href="https://www.linkedIn.com/in/tejashwini-badagi" target="_blank">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2ZBsDfvQ2isYjlPw4O0rDUM4FLIylJaS3WQ04z3ya_g&s=10"
+                    height="50" width="50">
+            </a><br>
+            <a href="https://github.com/tejashwini-badagi" target="_blank">GitHub</a><br>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tejashwinibadagi863@gmail.com"
+                target="_blank">tejashwinibadagi863@gmail.com</a>
+        </div>
+        <section id="contact">
+            <h3>Contact</h3>
+            <form action="backend.php">
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required><br><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <p>Connect on social media</p>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5sN8L3ruA9JUNXg3mRpTm58SgOREeQD0D-uaOtTpkog&s=10"
+                        height="50" width="50">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqLyiYI6toDd8wc_g3Sk_iHP__XQAd-hrFslE2QIQOVQ&s=10"
+                        height="50" width="50">
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+                    <input style="background-color: green; color: white;" type="submit" value="Submit">
+                </div>
+            </form>
+
+
+</body>
+
+</html>

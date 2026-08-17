@@ -1,0 +1,10 @@
+* {
+ background-color: powderblue;
+}
+h1,h2{
+    color: blue;
+}
+
+<!--this is grouping selector which applies the same style to multiple elements-->
+
+< !--univeral selector(*) applies the background color to all the elements in the page even box but element selector(body) makes background color specific to the body element -->

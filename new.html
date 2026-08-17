@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="kn"> <!-- provide lang for converting lang -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+        background: #f5f7fb;
+        color: #333;
+        padding: 30px;
+    }
+
+    body > h1 {
+        text-align: center;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+        padding: 30px;
+        border-radius: 15px;
+        margin-bottom: 30px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    p {
+        max-width: 1000px;
+        margin: 0 auto 30px;
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        text-align: justify;
+    }
+
+    h2 {
+        max-width: 1000px;
+        margin: 30px auto 15px;
+        color: #5a3d8e;
+    }
+
+    ol,
+    ul {
+        max-width: 1000px;
+        margin: 0 auto 25px;
+        background: white;
+        padding: 25px 45px;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    ol li,
+    ul li {
+        margin-bottom: 10px;
+    }
+
+    ol li::marker {
+        color: #667eea;
+        font-weight: bold;
+    }
+
+    ul li::marker {
+        color: #764ba2;
+    }
+
+    dl {
+        max-width: 1000px;
+        margin: 30px auto;
+    }
+
+    dt {
+        background: #667eea;
+        color: white;
+        padding: 15px 20px;
+        border-radius: 10px 10px 0 0;
+        font-size: 20px;
+    }
+
+    dd {
+        background: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 0 0 10px 10px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    img {
+        display: block;
+        width: 500px;
+        max-width: 100%;
+        height: 300px;
+        object-fit: cover;
+        margin: 15px auto 30px;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    strong {
+        color: inherit;
+    }
+
+    h2 + ol,
+    h2 + ul {
+        border-left: 5px solid #667eea;
+    }
+
+    /* Personal development nested lists */
+    ol > ul {
+        box-shadow: none;
+        background: #f5f7fb;
+        margin: 5px 0 15px;
+        padding: 10px 30px;
+    }
+
+    /* Mobile responsive design */
+    @media (max-width: 600px) {
+        body {
+            padding: 15px;
+        }
+
+        body > h1 {
+            font-size: 26px;
+            padding: 20px;
+        }
+
+        p,
+        ol,
+        ul,
+        dd {
+            padding: 18px;
+        }
+
+        h2 {
+            font-size: 22px;
+        }
+
+        dt {
+            font-size: 18px;
+        }
+    }
+</style>
+</head>
+
+<body>
+    <h1>My Life Portfolio</h1>
+    <p>ಜೀವನ — Life
+        ಜೀವನವು ಅಂದವಾದರೂ ಸ್ವಲ್ಪ ಗೋಜಿನ ಪ್ರಯಾಣ. ಖುಷಿಯ ಕ್ಷಣಗಳು, ಸವಾಲುಗಳು, ಬೆಳವಣಿಗೆ ಮತ್ತು ಕಲಿಕೆಯ ಪಾಠಗಳಿಂದ ತುಂಬಿದೆ. ಇದು
+        ಯಾವಾಗಲೂ ಬದಲಾಗುತ್ತಾ ಇರುತ್ತದೆ — ನಮಗೆ ಸಹನೆ, ಧೈರ್ಯ ಮತ್ತು ಕೃತಜ್ಞತೆ ಕಲಿಸುತ್ತಾ. ಪ್ರತಿಯೊಂದು ಅನುಭವ, ಅದು ಒಳ್ಳೆಯದಾಗಿರಲಿ
+        ಅಥವಾ ಕೆಟ್ಟದಾಗಿರಲಿ, ನಮ್ಮ ವ್ಯಕ್ತಿತ್ವವನ್ನು ರೂಪಿಸುತ್ತದೆ ಮತ್ತು ಈ ಜಗತ್ತಿನ ಅರ್ಥವನ್ನು ಆಳವಾಗಿ ಅರಿಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.
+
+        ಕನಸುಗಳನ್ನು ಹಿಂಬಾಲಿಸುವುದಕ್ಕೂ, ಈ ಕ್ಷಣವನ್ನು ಮೆಚ್ಚಿಕೊಳ್ಳುವುದಕ್ಕೂ ನಡುವಿನ ಸಣ್ಣ ಸಮತೋಲನವೇ ಜೀವನದ ಸೌಂದರ್ಯ. ಜೀವನದ ನಿಜವಾದ
+        ಅರ್ಥ ಸಂಬಂಧಗಳಲ್ಲಿ, ಪ್ರೀತಿಯಲ್ಲಿ, ದಯೆಯಲ್ಲಿ ಮತ್ತು ಒಬ್ಬರಿಂದ ಒಬ್ಬರಿಗೆ ಸ್ಫೂರ್ತಿ ನೀಡುವ ಸಾಮರ್ಥ್ಯದಲ್ಲಿದೆ.
+
+        ಸಹಾನುಭೂತಿ ಮತ್ತು ಧೈರ್ಯದಿಂದ ಬದುಕಿದಾಗ ನಾವು ಅಡೆತಡೆಗಳನ್ನು ದಾಟಬಹುದು ಮತ್ತು ನಮ್ಮ ಮನಸ್ಸು, ಆತ್ಮವನ್ನು ಬೆಳೆಸಬಹುದು. ಕೊನೆಗೆ,
+        ಜೀವನವು ಒಂದು ಅಮೂಲ್ಯ ಉಡುಗೊರೆ — ಅದು ನಮಗೆ ನಿರಂತರವಾಗಿ ಬೆಳೆಯಲು, ಸರಳದಲ್ಲೂ ಸೌಂದರ್ಯ ಕಂಡುಕೊಳ್ಳಲು ಮತ್ತು ಈ ಜಗತ್ತಿಗೆ
+        ಒಳ್ಳೆಯದನ್ನು ನೀಡಲು ಆಹ್ವಾನಿಸುತ್ತದೆ.Biographies & Quotations
+
+        ಇಲ್ಲಿ ನಿಮಗಾಗಿ ಆಯ್ದುಕೊಂಡಿರುವ ಪ್ರತಿಯೊಂದು ನುಡಿಮುತ್ತು ನಿಮ್ಮ ಜೀವನದ ಹಾದಿಯಲ್ಲಿ ಪ್ರೇರಣೆ, ಉತ್ಸಾಹ ಮತ್ತು ಬೆಳಕು ನೀಡುತ್ತದೆ.
+        ಕನ್ನಡ ಸಾಹಿತ್ಯ ಮತ್ತು ಸಂಪ್ರದಾಯದಿಂದ ಬಂದ ಈ ನುಡಿಗಳು ನಿಮ್ಮ ಮನಸ್ಸಿಗೆ ಶಾಂತಿ, ಧೈರ್ಯ ಮತ್ತು ಹೊಸ ದೃಷ್ಟಿಕೋನ ಕೊಡುತ್ತವೆ. ಇವು
+        ನಿಮ್ಮ ಜೀವನಕ್ಕೆ ಅರ್ಥ, ಆಶೆ ಮತ್ತು ಪ್ರೇರಣೆ ತುಂಬುವಂತಿವೆ.</p>
+    <h2>🏅 Major life achievements</h2>
+    <ol type="A">
+        <li>Graduated with a degree in Computer Science Engineering from Angadi Institute of Technology and Management,
+            Belagavi (2022 - 2026)</li>
+        <li>Developed a web application for a local business, improving their online presence and customer engagement
+        </li>
+        <li>Completed an internship at a leading tech company, gaining hands-on experience in software development and
+            project management</li>
+        <li>Participated in hackathons and coding competitions, winning awards for innovative solutions and teamwork
+        </li>
+    </ol>
+    <br>
+    <h2>Future Goals 🎯</h2>
+    <ul type="disc">
+        <li>To become a proficient software developer and contribute to innovative projects in the field of web
+            development and artificial intelligence</li>
+        <li>To pursue further education and certifications in emerging technologies to stay updated with industry trends
+        </li>
+        <li>To mentor and guide aspiring developers, sharing knowledge and experiences to help them succeed in their
+            careers</li>
+        <li>To work on projects that have a positive impact on society, leveraging technology for social goo</li>
+    </ul>
+    <!--to write 100 of list i use ul>li*100 and to write 100 of ordered list i use ol>li*100-->
+    <dl>
+        <dt><strong>Computer Science Engineering 💻</strong></dt>
+        <dd>A field of study that focuses on the principles and techniques of designing, developing, and analyzing
+            software and hardware systems.Computer science and engineering (CSE) is an academic subject comprising
+            approaches of computer science and computer engineering. There is no clear division in computing between
+            science and engineering, just like in the field of materials science and engineering. However, some classes
+            are historically more related to computer science (e.g. data structures and algorithms), and other to
+            computer engineering (e.g. computer architecture). Some universities and institutions in India (like IITs)
+            have academic departments named as Department of CSE. CSE is also a term often used in Europe to translate
+            the name of technical or engineering informatics academic programs. It is offered in both undergraduate as
+            well postgraduate with specializations.[1]
+            So, CSE may refer to: academic subject, academic program, academic department</dd>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx2zlAPt08bCtWC0pcOaGrfxUmR5YaxrhPEtpOeFiYVQ&s=10" alt="Computer Science Engineering" width="500" height="300">
+            <br>
+        <dt><strong>Web Development</strong></dt>
+        <dd>The process of creating and maintaining websites, including web design, web content development,
+            client-side/server-side scripting, and network security configuration.Web development includes many
+            individual tasks, including web design, web content development, networking, and coding.[2] Among web
+            professionals, "web development" usually refers to the main non-design aspects of building websites: writing
+            markup and coding.[3]
+
+            Web development is generally split into two fields: front-end development and back-end development.
+            Front-end developers create the user interface of websites, turning web designs into HTML, CSS, and
+            JavaScript code. Front-end developers must also make sure that websites work consistently across different
+            browsers and devices.[4] Back-end development, also known as server-side development, focuses on the
+            infrastructure behind a website, including APIs, database management, and security.[1][4] Some choose to be
+            full-stack developers, meaning they work on both the front-end and back-end.[2</dd>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsntB2qcTO5K279HJVfM-O1VKO8pWEWp4fB0ieR-fVtA&s=10"
+    alt="Web Development" width="500" height="300">
+    </dl>
+
+    <h2>Personal development plans🚀</h2>
+    <ol>
+        <li><strong>Short term goal</strong></li>
+        <ul>
+            <li>master react</li>
+            <li>get placed</li>
+        </ul>
+        <li><strong>Long term goal</strong></li>
+        <ul>
+            <li>get a job in google</li>
+            <li>become a software engineer</li>
+    </ol>
+    <p><a href="https://www.google.com" target="_blank">Visit Google</a></p>
+</body>
+
+</html>
